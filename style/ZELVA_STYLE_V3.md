@@ -1,5 +1,7 @@
 # Zelva style v3: shapes, proportions, shading, texture, color
 
+> **Status: the rendering advice here is superseded.** Feedback on the round-3 test: pushing "flat colour, few interior lines, remove hatching" was the wrong direction. The round-2 king (Drupada A) rendering (lighting, ink texture, halation, painterly shading) was the right base, about 40% there. Keep that rendering. Only the **design layer** (shape, proportion, face structure, body shape, environment shapes) needs changing. Sections 1 and 7 (proportions, cast designs) still apply. The style block in section 8 should not be used. See `scenes/fish-eye/ROUND3B.md`.
+
 Written after rounds 1–2. It **replaces** two earlier v1 rules:
 - "no soft shading": Zelva *does* use soft, hand-painted tonal patches.
 - "grain ≈ 0": the texture is real, but it sits in specific places (hair, eye sockets, blush), not all over the fills.
