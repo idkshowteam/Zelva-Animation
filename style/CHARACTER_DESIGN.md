@@ -120,6 +120,8 @@ Each sketch already shows this thinking. The primary shape of each one:
 
 Mapped onto the theory: rectangles and tall ovals carry calm and dignity, the round face carries warmth, the triangle carries severity, the trapezoid carries mass and power, and the big cranium carries intellect.
 
+**Cast mapping (decided by the user):** #4 = Arjuna, #5 = Drupada, #2 = Draupadi. #6 (glasses) is only an example and is not used.
+
 ## 5. Process for each new character
 1. **Traits:** three words for who they are and one for what they want.
 2. **Primary shape** chosen from the traits (section 1), plus one contrasting accent shape.
