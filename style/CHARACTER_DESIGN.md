@@ -49,6 +49,37 @@ Push **one or two** parts hard. Leave everything else simple so the push reads.
 - **Proportions follow the role, not realism.** In the same frame, the guard is a block, the king is a pear and the official is a column.
 - **Few interior lines.** Ink ticks go only on hair, brows and stubble.
 
+## 3a. The Zelva cast read shape by shape
+How the reference frames turn personality into shape.
+
+| Frame | Character | Head shape | Body shape | What is pushed | Personality it gives |
+|---|---|---|---|---|---|
+| V06 | gold-chain brute | tombstone: narrow top, widening into a giant jaw that merges with the neck | massive, no visible neck | **jaw + neck mass** fills the lower two thirds; features crowded into the top third; helmet hair with scalloped bangs | power, vanity, dim. Comedy comes from angry brows over a tiny "o" mouth. |
+| V11 left | cowboy | small, round-topped | **barrel** torso, huge hairy forearms, short legs, big boots | forearms and chest | strong, simple, honest, grounded |
+| V11 right | suited con man | small, with a curly hair mass and a tiny hat | **very tall thin line**, long legs, bent forward | a **long pointed nose jutting sideways**, a curled mustache, half-lidded eyes | sly, smooth, untrustworthy |
+| V12 centre | boss | small round head, slicked grey hair | a **mound / pear**: the coat makes the body a huge soft hill | body mass, flat hands spread on the table | wealth, greed, control without moving |
+| V12 sides | henchmen | tiny | **inverted triangles** in long coats | shoulders | muscle, threat. One long-faced, one round and grinning, so even sidekicks differ. |
+| V08 left | guard | square, wide, red, mustache | wide block | width | tough, stern |
+| V08 right | guard | **long, drooping**, droopy lids, long nose, thin mustache | tall narrow | length of the face | weary, sly, cold |
+| V08 centre | elder | small, bald, round | small, hunched, swallowed by the robe | the beard mass | frail, wise, a victim |
+| V09 | rich official | a **long narrow pink column** with a jutting chin, framed by a huge cloud wig | dark wide trapezoid coat | the wig mass, a long pointed nose, smug half-lids | smug, greedy, pompous |
+| H02 left | queen | small, boxy, with bangs, sitting inside a huge ruff | buried in the costume | **big round staring eyes**, tiny pursed lips, tears | fragile, trapped, scared |
+| H02 right | king | **huge round red head**, no neck | barrel | head size, a big nose, slit eyes, a toothy grin under a mustache | gross, overbearing, entitled |
+| H01 | boy | round, with big ears | small | round eyes, a small mouth | innocent, scared |
+| V01 | stern woman | **long face tapering to a V chin**, framed by a black curtain of hair | — | **straight, angled lines**: flat brows, narrow eyes, a long straight nose line, rectangular blush | stern, proud, unbending |
+| V05 / H03 | mustache men | wide | — | the mustache as the biggest shape on the face | bluster, drama |
+
+**Patterns:**
+- **The face is a big flat plane.** Features are small and clustered, so the empty face area is itself a shape (jaw, chin, cheeks).
+- **The nose is the most designed feature**, often with a darker red tip. Long and pointed reads as sly or smug. Fleshy reads as earthy or comic. A long straight line reads as stern.
+- **Eyes come in two modes.** Half-lidded almonds with a dot pupil (the lid cuts across the pupil) read as deadpan, smug, weary or stern. Big round whites with a dot read as panic or innocence.
+- **Ears** are C-shapes that often stick out, bigger on comic and young characters.
+- **Straight lines carry seriousness; curves carry comedy or softness.** V01 is all straights, the H02 king is all curves.
+- **Mass carries status.** Bosses and kings are the biggest shapes in a frame. Underlings repeat a simpler shape.
+- **Costume extends the silhouette.** Wigs, ruffs, coats and helmets turn the body into one bold shape.
+- **Pairs are designed as opposites:** short-wide against tall-thin (V11), huge against small (H02), square against long (V08). When two characters share a frame, give them opposite shapes.
+- **Hands are big everywhere**, with sausage fingers, even on frail characters (V08 elder).
+
 ## 4. Reading of the sketch page (sketch_01)
 Each sketch already shows this thinking. The primary shape of each one:
 
