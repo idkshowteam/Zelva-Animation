@@ -26,7 +26,7 @@ Compare each result side by side with the Zelva frames, then iterate.
 - `style/ZELVA_COMPARISON.md`: measured gaps between our outputs and Zelva, plus the v3 prompt rules. Read this first.
 - `style/CHARACTER_DESIGN.md`: shape language, the cast read frame by frame, the sketch mapping.
 - `scenes/fish-eye/CHARACTER_SHEETS.md`: shape plan and the v2 prompt bodies for all 11 sheets. Rewrite the style part with the v3 rules.
-- The v3 prompts for Drupada, Draupadi, Arjuna and the turnaround were given in chat. They follow the rules in `ZELVA_COMPARISON.md`: attach the palette image, hex colours, cool indigo/plum shadows, thick `#19171B` brush ink, grain and dust specks, gouache blotching, a halation backlight, a blurred dusky periwinkle backdrop, and no vector look, offset outline shadows or plain grey background.
+- `scenes/fish-eye/PROMPTS_V3.md`: the v3 prompts for Drupada, Draupadi, Arjuna and the turnaround. They follow the rules in `ZELVA_COMPARISON.md`: attach the palette image, hex colours, cool indigo/plum shadows, thick `#19171B` brush ink, grain and dust specks, gouache blotching, a halation backlight, a blurred dusky periwinkle backdrop, and no vector look, offset outline shadows or plain grey background.
 - `tools/zelva_grade.py`: measuring and fallback grade (`python3 tools/zelva_grade.py IMG -o OUT`).
 
 ## Status
