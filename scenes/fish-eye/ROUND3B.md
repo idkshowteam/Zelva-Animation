@@ -1,5 +1,7 @@
 # Round 3B: keep the round-2 rendering, change only the design
 
+> **Superseded for character sheets (v2):** the user found Drupada A too organic, detailed and realistic for the simple Zelva look. Character, prop and environment sheets now take their style only from the Zelva frames and their shapes from the pencil sketch. See `CHARACTER_SHEETS.md`.
+
 Rule from feedback: the Drupada A rendering from round 2 (lighting, ink texture, halation, painterly shading, close-up feel) is the base. Do **not** flatten it.
 Change only: character shapes, proportions, face structure, body shapes, environment shapes, and the wide-shot staging.
 
