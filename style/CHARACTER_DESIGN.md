@@ -1,0 +1,73 @@
+# Character design: shape language and exaggeration
+
+How we turn a character brief into a Zelva-style design. It works with `ZELVA_STYLE_V3.md` (rendering, colour, light) and covers the **design layer**: shapes, proportions and faces.
+
+Sources: the Zelva reference pack (V01–V15, H01–H07), the sketch page `sketches/sketch_01_face_studies.jpg`, and three videos on shape language ("Shape Language In Character Design", Winged Canvas; "What is Shape Language?", tripplejaz; "Shape Language", Sauer's Virtual Art Room). The videos could not be played from the cloud session; only their titles were read. Sections 1–2 are the standard theory they teach.
+
+## 1. The three base shapes
+
+| Shape | What it says | Where Zelva uses it |
+|---|---|---|
+| **Circle / oval** | soft, friendly, innocent, comic, harmless, indulgent | the child's round head and cheeks (V10), the queen's round face (H02), fat bellies |
+| **Square / rectangle** | stable, strong, stubborn, reliable or immovable, heavy | the brute's box head and jaw (V06), squat guards (V08), the cowboy's block body (V04) |
+| **Triangle** | energy, danger, cunning, ambition. Point up = heroic, rising (V-shaped torso). Point down = unstable, threatening, sly. | the inverted-triangle strongman, pointed chins, sharp brows, villain profiles (V11 suited man) |
+
+**Shapes are used in layers:**
+1. A **primary shape** for the whole silhouette, which sets the main read.
+2. A **secondary shape** for the head and torso, which adds nuance.
+3. **Accent shapes** for details: brows, eyes, hair, nose.
+
+**Contrast inside a character makes it interesting.** A round body with triangle brows reads as jolly but hot-tempered. A square body with round eyes reads as a gentle giant. A tall rectangle with a sharp triangular nose reads as refined but arrogant.
+
+Push **big / medium / small** on every design. One part dominates, one supports, one is tiny. Avoid even sizes.
+
+Set **straight lines against curves**: a straight back against a round belly, a flat brow over a round cheek.
+
+## 2. Exaggeration: which part you push decides who they are
+
+| Body part | Pushed big / long | Pushed small / short |
+|---|---|---|
+| Head (relative to body) | childlike, or a thinker | brute strength, simple-minded |
+| Cranium above the eyes | intellect, a scholar, a planner | a low brow reads as brute or crude |
+| Jaw | will, stubbornness, power | weak, timid, sly |
+| Nose (**Zelva's personality feature**) | long and thin = refined, proud. Fleshy bulb = earthy, comic, indulgent. Hooked = sly. | a small button nose = young, innocent |
+| Eyes | big and round = scared, innocent | tiny dots = deadpan or comic. Narrow slits = intent, scheming. Heavy lids = proud, bored, sensual, weary. |
+| Neck | long = elegant, aristocratic, aloof | none, head sunk into the shoulders = heavy, powerful, stubborn |
+| Shoulders | wide = protector, warrior | sloped = gentle, weak, or old |
+| Belly | wealth, appetite, comfort, joviality | a lean, ascetic frame |
+| Hands | **oversized on everyone in Zelva**: thick fingers, drawn with care | — |
+| Legs | long = grace, elegance | short = comic, grounded, stubborn |
+| Facial hair | a mustache or beard as a graphic flag that can dominate the face (V05, H03, V08) | clean-shaven = young or plain |
+| Hair mass | treated as one shape: cloud, helmet, spikes, curtain | — |
+
+Push **one or two** parts hard. Leave everything else simple so the push reads.
+
+## 3. Zelva-specific rules
+- **One silhouette idea per character.** It has to read as a solid black shape.
+- **Features are small and clustered on a big face plane.** The nose anchors the face. Mouths are small and set low.
+- **Faces are caricature, never pretty or generic.** Even the heroes have an odd, specific feature.
+- **Proportions follow the role, not realism.** In the same frame, the guard is a block, the king is a pear and the official is a column.
+- **Few interior lines.** Ink ticks go only on hair, brows and stubble.
+
+## 4. Reading of the sketch page (sketch_01)
+Each sketch already shows this thinking. The primary shape of each one:
+
+| # | Position | Primary shape | Pushed | Read |
+|---|---|---|---|---|
+| 1 | top left | tall narrow oval head on a long neck | very long nose (the dominant feature), small topknot, tiny dot eyes and a small smile | calm, refined, ascetic, slightly comic |
+| 2 | top middle | wide round face inside an arched hair frame | round face, big almond eyes, small bow mouth, nose ring | soft, warm, gentle, maternal or youthful |
+| 3 | top right | peaked triangle (hair or veil rising to a point) over a narrower face | the triangle top, heavy-lidded eyes, saree diagonals across the body | more severe, proud, guarded than #2 |
+| 4 | bottom left | tall rectangle face with long wavy hair falling to the shoulders | length of the face, a long straight nose line, closed eyes, bare chest | steady, heroic, inward, meditative |
+| 5 | bottom middle | a huge trapezoid / mountain: head merges into very wide shoulders with no neck | width, a giant mustache-and-beard mass, small eyes, flat top with hair tufts | immovable power, a king or a warrior, heavy and stubborn |
+| 6 | bottom right | tall box cranium with a small lower face | the cranium, round glasses with dot eyes, tiny nose and mouth | intellect, a thinker, mild and precise |
+
+Mapped onto the theory: rectangles and tall ovals carry calm and dignity, the round face carries warmth, the triangle carries severity, the trapezoid carries mass and power, and the big cranium carries intellect.
+
+## 5. Process for each new character
+1. **Traits:** three words for who they are and one for what they want.
+2. **Primary shape** chosen from the traits (section 1), plus one contrasting accent shape.
+3. **Push:** one or two body parts to exaggerate and one to shrink (section 2).
+4. **Silhouette check:** would they read as a black shape next to the rest of the cast? Are they different enough from the others?
+5. **Face:** the anchor feature (usually the nose or the facial hair), the eye type, brow angle and mouth.
+6. **Costume and colour:** costume follows the silhouette. Use a local colour that contrasts with neighbours (see V3 §5).
+7. **Prompt:** describe the shapes in plain words ("head sunk into very wide shoulders, no neck") rather than naming the character type.
