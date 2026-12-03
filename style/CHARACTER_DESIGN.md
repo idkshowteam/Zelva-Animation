@@ -42,6 +42,32 @@ Set **straight lines against curves**: a straight back against a round belly, a 
 
 Push **one or two** parts hard. Leave everything else simple so the push reads.
 
+## 2a. Lessons from the shape-language sheets (reference set 2)
+Five teaching sheets were shared in chat (not stored in the repo: they are third-party artwork, mostly by Mitch Leeuwe): pig/boar, hamsters, headdress faces, square/circle/triangle heads, and full bodies with shape overlays.
+
+1. **The same character can become three personalities by changing only the shape.** The same pig is friendly as a circle, strong as a square and dangerous as a triangle. The same hamster is greedy as a circle, stubborn as a square and frantic as a triangle.
+2. **Shape sets the posture and the acting, not just the outline.**
+   - A circle sits upright and bounces.
+   - A square plants its feet, crosses its arms and has heavy lids.
+   - A triangle leans forward, with its weight on the front, ready to move.
+
+   Pick the shape first, and the poses follow from it.
+3. **Which way a triangle points matters.**
+   - A triangle pointing forward (the boar's head) reads as attack.
+   - An inverted triangle head (a wide cranium over a pointed chin and long nose) reads as nervous, sly or brainy.
+   - An upright triangle (a wide jaw or base) reads as heavy and grounded.
+4. **Details repeat the main shape.** Spiky hair, pointed ears and tusks go on the triangle. Smooth skin and round ears go on the circle. Sparse bristles and blunt feet go on the square. Texture follows shape too.
+5. **Hair and headwear complete the head shape.** A flat headdress squares the head. Hair parted to a peak makes a triangle. A wide jaw under a narrow cap makes a pear. In our cast, crowns, turbans, veils, buns and topknots should be chosen to finish the head shape, not just as costume.
+6. **Bodies are built from stacked shapes.**
+   - The young hero is made of circles: soft and approachable.
+   - The brute is stacked rectangles: a small square head on a huge rectangular torso, with block legs.
+   - The sorceress is long tapering slivers: elegant, dangerous, otherworldly.
+   - The huntress is diamonds and an X: slender and agile.
+   - The boar is a big rectangle body with a forward triangle head: mass driving an attack.
+7. **Mix one main shape with a contrasting accent.** The pig with sharp eyebrows, or the round hero with a long spear.
+
+**Translating this into Zelva:** keep the theory, not the rendering. These sheets use a cute feature-film style with big expressive eyes. Zelva keeps small eyes and features on large flat face planes, deadpan expressions, and stronger caricature. The shape does the acting and the face stays understated.
+
 ## 3. Zelva-specific rules
 - **One silhouette idea per character.** It has to read as a solid black shape.
 - **Features are small and clustered on a big face plane.** The nose anchors the face. Mouths are small and set low.
